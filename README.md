@@ -1,0 +1,2 @@
+# Krrish.py
+assignment questions
